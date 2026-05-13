@@ -7,8 +7,8 @@ dir_path = os.path.dirname(os.path.abspath(__file__)) # get the path of the curr
 
 def get_data_from_csv():
     """
-        get data from csv file
-        :return: list data
+    get data from csv file
+    :return: list data
     """
     file_path = dir_path + "/2018_Central_Park_Squirrel_Census_-_Squirrel_Data.csv"
     return pandas.read_csv(file_path)
@@ -38,12 +38,9 @@ def convert_lists_to_csv(fur_color_list, count_squirrels_color):
     :param count_squirrels_color: list of count squirrels by color
     :return: csv file
     """
-    headers = ["Fur Color", "Count"]
-    with open("squirrel_count.csv", "w") as csv_file:
-        writer = csv.writer(csv_file)
-        writer.writerow(headers)
-        for i in range(len(fur_color_list)):
-            writer.writerow([fur_color_list[i], count_squirrels_color[i]])
+    data_dict = {"Fur Color": fur_color_list, "Count": count_squirrels_color}
+    df = pandas.DataFrame(data_dict)
+    df.to_csv("squirrel_count.csv", index=False)
 
 
 data = get_data_from_csv()
