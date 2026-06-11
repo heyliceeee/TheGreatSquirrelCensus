@@ -1,47 +1,48 @@
 # 🐿️ Squirrel Census Data Analysis  
-Análise de dados do Central Park Squirrel Census usando Python e **pandas**.
+Data analysis of the Central Park Squirrel Census using Python and **pandas**.
 
-## 📌 Objetivo  
-O projeto analisa um ficheiro CSV contendo registos do *Central Park Squirrel Census* e produz um resumo com o número de esquilos por cor de pelagem. É uma introdução prática à **análise de dados** e ao uso de tabelas com pandas para transformar dados reais em informação estruturada.
-
----
-
-## 📁 Dados utilizados  
-O ficheiro **2018_Central_Park_Squirrel_Census_-_Squirrel_Data.csv** contém várias colunas sobre observações de esquilos, incluindo:
-
-- Localização  
-- Comportamentos  
-- Cor da pelagem  
-- Condições da observação  
-
-O projeto utiliza especificamente a coluna **Primary Fur Color** para identificar e contar as cores existentes.
+## 📌 Objective  
+The project analyzes a CSV file containing records from the *Central Park Squirrel Census* and produces a summary of the number of squirrels by fur color. It serves as a practical introduction to **data analysis** and the use of pandas DataFrames to transform real‑world data into structured information.
 
 ---
 
-## 🔍 Funcionalidades
+## 📁 Data Used  
+The file **2018_Central_Park_Squirrel_Census_-_Squirrel_Data.csv** contains several columns describing squirrel observations, including:
 
-### **1. Leitura do dataset**
-O programa carrega o ficheiro CSV e converte-o numa tabela estruturada para análise.  
-### **2. Identificação das cores de pelagem**
-Extrai todas as cores de pelagem registadas, removendo valores nulos e duplicados.
+- Location  
+- Behaviors  
+- Fur color  
+- Observation conditions  
 
-### **3. Contagem de esquilos por cor**
-Conta quantos esquilos existem para cada cor identificada, criando um resumo estatístico simples. 
-
-### **4. Exportação dos resultados**
-Gera um novo ficheiro CSV (**squirrel_count.csv**) contendo:
-
-- Cor da pelagem  
-- Número de esquilos observados  
+The project specifically uses the **Primary Fur Color** column to identify and count the existing colors.
 
 ---
 
-## 🧠 Aprendizagens  
-Este projeto reforça conceitos essenciais de:
+## 🔍 Features  
 
-- Manipulação de ficheiros CSV  
-- Estruturas tabulares com pandas  
-- Limpeza e filtragem de dados  
-- Extração de valores únicos  
-- Contagem e agregação de informação  
-- Exportação de resultados para novos ficheiros  
+### **1. Dataset loading**  
+The program loads the CSV file and converts it into a structured table for analysis.
+
+### **2. Fur color identification**  
+Extracts all recorded fur colors, removing null and duplicate values.
+
+### **3. Squirrel count by color**  
+Counts how many squirrels exist for each identified color, producing a simple statistical summary.
+
+### **4. Exporting results**  
+Generates a new CSV file (**squirrel_count.csv**) containing:
+
+- Fur color  
+- Number of squirrels observed  
+
+---
+
+## 🧠 Learning Outcomes  
+This project reinforces essential concepts:
+
+- CSV file manipulation  
+- Tabular data structures with pandas  
+- Data cleaning and filtering  
+- Extraction of unique values  
+- Counting and aggregating information  
+- Exporting results to new files  
